@@ -2272,7 +2272,7 @@ platform: "letterboxd"},
   "image": "Draft/caf-de-raaf-nog-steeds-gesloten.jpg",
   "director": "J.M.H. Berckmans",
   "rating": 3.5,
-  "platform": "letterboxd",
+  "platform": "storygraph",
   "link": ""
 },
   {
@@ -2293,10 +2293,10 @@ platform: "letterboxd"},
 },
   {
   "title": "Bechamel Mucho",
-  "year": "2011",
+  "year": "2024",
   "director": "Dimitri Verhulst",
-  "rating": 2.5,
-  "platform": "letterboxd",
+  "rating": 3,
+  "platform": "storygraph",
   "link": ""
 },
 
