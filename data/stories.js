@@ -2299,5 +2299,13 @@ platform: "letterboxd"},
   "platform": "storygraph",
   "link": ""
 },
+  {
+  "title": "Dexter (Seizoen 3)",
+  "year": "2008",
+  "director": "Michael Cuesta",
+  "rating": 3.5,
+  "platform": "letterboxd",
+  "link": ""
+}
 
  ];
