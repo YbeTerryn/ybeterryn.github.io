@@ -2304,7 +2304,15 @@ platform: "letterboxd"},
   "year": "2008",
   "director": "Michael Cuesta",
   "rating": 3.5,
-  "platform": "letterboxd",
+  "platform": "serializd",
+  "link": ""
+}
+  {
+  "title": "South Park (Seizoen 29)",
+  "year": "2026",
+  "director": "Trey Parker, Matt Stone",
+  "rating": 3.5,
+  "platform": "serializd",
   "link": ""
 }
 
