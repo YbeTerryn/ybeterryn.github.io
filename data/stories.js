@@ -2315,5 +2315,13 @@ platform: "letterboxd"},
   "platform": "serializd",
   "link": ""
 },
+  {
+  "title": "Soudain",
+  "year": "2026",
+  "director": "Ryusuke Hamaguchi",
+  "rating": 3,
+  "platform": "letterboxd",
+  "link": ""
+},
 
  ];
