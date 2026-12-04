@@ -2306,7 +2306,7 @@ platform: "letterboxd"},
   "rating": 3.5,
   "platform": "serializd",
   "link": ""
-}
+},
   {
   "title": "South Park (Seizoen 29)",
   "year": "2026",
@@ -2314,6 +2314,6 @@ platform: "letterboxd"},
   "rating": 3.5,
   "platform": "serializd",
   "link": ""
-}
+},
 
  ];
