@@ -80,6 +80,11 @@ const stories = [
     award: "Shortlist Verhaal van de Maand"
   // Dit klopt, want op GitHub is dit ook kleine letters
   },
+      {
+    title: "Drie Revolutionairen",
+    date: "Offer 12",
+  // Dit klopt, want op GitHub is dit ook kleine letters
+  },
 ];
 
 const archiveStories = [
@@ -170,6 +175,7 @@ const archiveStories = [
      {
     title: "Eindeloos Vertier",
     image: "Draft/archief.jpg",
+    award: "Gepubliceerd op Verhaal van de Maand",
     date: "Essay",
   },
 ];
