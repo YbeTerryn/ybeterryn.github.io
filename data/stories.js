@@ -2323,5 +2323,13 @@ platform: "letterboxd"},
   "platform": "letterboxd",
   "link": ""
 },
+  {
+  "title": "Love Hotel",
+  "year": "1985",
+  "director": "Shinji Sōmai",
+  "rating": 4,
+  "platform": "letterboxd",
+  "link": ""
+},
 
  ];
