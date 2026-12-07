@@ -2337,5 +2337,13 @@ platform: "letterboxd"},
   "platform": "letterboxd",
   "link": ""
 },
+  {
+  "title": "Super Fly",
+  "year": "1972",
+  "director": "Gordon Parks Jr.",
+  "rating": 3,
+  "platform": "letterboxd",
+  "link": ""
+},
 
  ];
