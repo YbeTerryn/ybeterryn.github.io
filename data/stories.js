@@ -2345,5 +2345,13 @@ platform: "letterboxd"},
   "platform": "letterboxd",
   "link": ""
 },
+  {
+  "title": "Don't Look Up",
+  "year": "2021",
+  "director": "Adam McKay",
+  "rating": 3.5,
+  "platform": "letterboxd",
+  "link": ""
+},
 
  ];
