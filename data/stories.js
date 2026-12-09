@@ -2353,5 +2353,13 @@ platform: "letterboxd"},
   "platform": "letterboxd",
   "link": ""
 },
+  {
+  "title": "Michael",
+  "year": "2026",
+  "director": "Antoine Fuqua",
+  "rating": 2.5,
+  "platform": "letterboxd",
+  "link": ""
+},
 
  ];
