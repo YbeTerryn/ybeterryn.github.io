@@ -2377,6 +2377,15 @@ platform: "letterboxd"},
   "platform": "letterboxd",
   "link": ""
 },
+  {
+  "title": "Fouché",
+  "year": "2026",
+  "director": "Brechtje Louwaard",
+  "rating": 3.5,
+  "platform": "play",
+  "link": ""
+},
+
   
 
  ];
