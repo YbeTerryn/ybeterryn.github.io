@@ -2361,5 +2361,22 @@ platform: "letterboxd"},
   "platform": "letterboxd",
   "link": ""
 },
+  {
+  "title": "Das Leben der Anderen",
+  "year": "2006",
+  "director": "Florian Henckel von Donnersmarck",
+  "rating": 4,
+  "platform": "letterboxd",
+  "link": ""
+},
+  {
+  "title": "Le Faux Soir",
+  "year": "2026",
+  "director": "Michaël R. Roskam",
+  "rating": 4,
+  "platform": "letterboxd",
+  "link": ""
+},
+  
 
  ];
