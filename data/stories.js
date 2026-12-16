@@ -2393,6 +2393,14 @@ platform: "letterboxd"},
   "platform": "letterboxd",
   "link": ""
 },
+  {
+  "title": "Dexter (Seizoen 4)",
+  "year": "2009",
+  "director": "Michael Cuesta",
+  "rating": 4.5,
+  "platform": "serializd",
+  "link": ""
+},
 
   
 
