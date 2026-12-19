@@ -2401,6 +2401,15 @@ platform: "letterboxd"},
   "platform": "serializd",
   "link": ""
 },
+  {
+  "title": "Visitor Q",
+  "year": "2001",
+  "director": "Takashi Miike",
+  "rating": 3,
+  "platform": "letterboxd",
+  "link": ""
+},
+
 
   
 
