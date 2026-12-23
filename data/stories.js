@@ -2416,7 +2416,7 @@ platform: "letterboxd"},
   "rating": 3.5,
   "platform": "letterboxd",
   "link": ""
-}
+},
   {
   "title": "Masculin Féminin",
   "year": "1966",
