@@ -2417,6 +2417,15 @@ platform: "letterboxd"},
   "platform": "letterboxd",
   "link": ""
 }
+  {
+  "title": "Masculin Féminin",
+  "year": "1966",
+  "director": "Jean-Luc Godard",
+  "rating": 3.5,
+  "platform": "letterboxd",
+  "link": ""
+}
+
 
 
 
