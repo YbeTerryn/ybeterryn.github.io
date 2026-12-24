@@ -2425,6 +2425,15 @@ platform: "letterboxd"},
   "platform": "letterboxd",
   "link": ""
 }
+  {
+  "title": "The Further Mis-Adventures of Cliff Booth",
+  "year": "2026",
+  "director": "David Fincher",
+  "rating": 3.5,
+  "platform": "letterboxd",
+  "link": ""
+}
+
 
 
 
