@@ -2433,6 +2433,15 @@ platform: "letterboxd"},
   "platform": "letterboxd",
   "link": ""
 },
+  {
+  "title": "Le Ballon Rouge",
+  "year": "1956",
+  "director": "Albert Lamorisse",
+  "rating": 4,
+  "platform": "letterboxd",
+  "link": ""
+},
+
 
 
 
