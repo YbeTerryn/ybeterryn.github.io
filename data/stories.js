@@ -2456,15 +2456,5 @@ platform: "letterboxd"},
   "rating": 3,
   "platform": "letterboxd",
   "link": ""
-}
-
-
-
-
-
-
-
-
-  
-
+} 
  ];
