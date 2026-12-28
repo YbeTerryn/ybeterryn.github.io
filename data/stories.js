@@ -2449,6 +2449,15 @@ platform: "letterboxd"},
   "platform": "storygraph",
   "link": ""
 },
+  {
+  "title": "Le Sang d'un Poète",
+  "year": "1932",
+  "director": "Jean Cocteau",
+  "rating": 3,
+  "platform": "letterboxd",
+  "link": ""
+}
+
 
 
 
