@@ -2456,5 +2456,14 @@ platform: "letterboxd"},
   "rating": 3,
   "platform": "letterboxd",
   "link": ""
-} 
+},
+  {
+  "title": "Rock & Roll met Frieda Vindevogel",
+  "year": "1991",
+  "director": "J.M.H. Berckmans",
+  "rating": 3.75,
+  "platform": "storygraph",
+  "link": ""
+}
+
  ];
