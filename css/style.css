@@ -34,15 +34,8 @@ a {
     text-decoration: none;
 }
 
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  background: url('https://grainy-gradients.vercel.app/noise.svg');
-  opacity: 0.03;
-  pointer-events: none;
-  z-index: 9999;
-}
+/* Decoratieve externe noise-achtergrond verwijderd.
+   Zo vermijden we een onnodige externe netwerkrequest. */
 
 /* ===== NAV ===== */
 #main-header {
